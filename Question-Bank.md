@@ -11,3 +11,5 @@ C) Focus primarily on the scope of the project
 D) Focus primarily on the schedule of the project
 
 (Answer B)
+
+Notes: See [[Agile Manifesto]] core values (e.g. individuals and interactions)
