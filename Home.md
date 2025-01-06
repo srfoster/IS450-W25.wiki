@@ -1,6 +1,6 @@
 ### 01-06-25
 
-* Created a [Question Bank](Question Bank)
+* Created a [[Question Bank]]
 
 ### 01-02-25
 
