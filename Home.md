@@ -1,6 +1,7 @@
 ### 01-06-25
 
 * Created a [[Question Bank]]
+* Created a page for [[Agile Manifesto]]
 
 ### 01-02-25
 
