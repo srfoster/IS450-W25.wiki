@@ -1,3 +1,7 @@
+### 01-16-25
+
+* Got a question about [[Scrum]] wrong
+
 ### 01-06-25
 
 * Created a [[Question Bank]]
